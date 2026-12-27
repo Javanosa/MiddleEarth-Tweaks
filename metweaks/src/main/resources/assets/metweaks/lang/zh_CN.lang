@@ -1,7 +1,6 @@
-# yet untranslated
-gui.close=Close
-gui.unitoverview.cMount=Mount
+gui.unitoverview.cMount=骑乘
 
+gui.close=关闭
 gui.closeDontShowAgain=不再显示
 gui.openConfig=打开设置
 gui.openConfig2=打开%1$s
@@ -80,14 +79,15 @@ gui.unitoverview.warriors=战士
 gui.unitoverview.farmers=农工
 gui.unitoverview.showNpc=显示%1$s
 
-gui.unitoverview.cIndex=索引
-gui.unitoverview.cBlocks=方块
+gui.unitoverview.cIndex=序号
+gui.unitoverview.cBlocks=距离
 gui.unitoverview.cInv=背包
 gui.unitoverview.cLvl=等级
-gui.unitoverview.cName=名称
+gui.unitoverview.cName=名字
 gui.unitoverview.cType=类型
 gui.unitoverview.cCompany=中队
 gui.unitoverview.cArmor=护甲
+
 
 gui.configconfirm.title=中洲微调配置更改确认
 gui.configconfirm.info=以下设置将被调整以在此服务器上游玩
